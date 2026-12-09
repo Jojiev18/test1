@@ -427,3 +427,33 @@ footer h2 { margin: 0; color: #88631e; font: italic 500 2rem var(--serif); }
   .petal { display: none; }
   .search-focus-line, .toggle-track::after { transition: none; }
 }
+
+/* Mobile only: slightly smaller names, slightly larger wedding details */
+@media (max-width: 620px) {
+  .hero h1 .couple-name {
+    font-size: .93em;
+  }	
+  .wedding-detail {
+    padding-inline: 4px;
+  }
+
+  .detail-label {
+    font-size: clamp(.69rem, 3vw, 1.28rem);
+  }
+
+  .wedding-detail strong {
+    font-size: clamp(1rem, 4.2vw, 1.87rem);
+  }
+
+  .wedding-detail small {
+    font-size: clamp(1.08rem, 4.4vw, 2.08rem);
+  }
+
+  .wedding-detail .ceremony-time {
+    font-size: clamp(1.08rem, 4.4vw, 2rem);
+  }
+}
+
+
+
+
